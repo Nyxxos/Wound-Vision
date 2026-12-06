@@ -1,19 +1,33 @@
 <!DOCTYPE html>
-<html lang ="en">
+<html lang="en">
+
 <head>
-    <meta charset = "UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wound Vision</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
-    <h1>Wound Vision</h1>
 
-    <p>
-        Image classification using ResNet-18 and transfer learning.
-    </p>
+    <div class="container">
 
-    <p>
-        Educational project not intended for medical diagnosis.
-    </p>
+        <h1>Wound Vision</h1>
+
+        <p class="description">
+            Image classification using ResNet-18 and transfer learning.
+        </p>
+
+        <div class="classes">
+            Abrasions | Bruises | Burns | Cut | Normal
+        </div>
+
+        <p class="disclaimer">
+            Educational project - not intended for medical diagnosis.
+        </p>
+
+    </div>
+
 </body>
 
 </html>
