@@ -22,8 +22,16 @@
             Abrasions | Bruises | Burns | Cut | Normal
         </div>
 
+        <form method="POST" enctype="multipart/form-data">
+            <input type="file" name="image" accept="image/*" required>
+
+            <button type="submit">
+                Analyse Image
+            </button>
+        </form>
+
         <p class="disclaimer">
-            Educational project - not intended for medical diagnosis.
+            Educational project not intended for medical diagnosis.
         </p>
 
     </div>
