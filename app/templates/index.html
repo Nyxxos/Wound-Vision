@@ -30,6 +30,12 @@
             </button>
         </form>
 
+        {% if filename %}
+        <p class="upload-message">
+            Uploaded: {{ filename }}
+        </p>
+        {% endif %}
+
         <p class="disclaimer">
             Educational project not intended for medical diagnosis.
         </p>
